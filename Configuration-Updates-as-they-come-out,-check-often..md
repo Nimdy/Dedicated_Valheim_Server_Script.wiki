@@ -5,7 +5,7 @@ Updated: 11 FEB 21
 ---start file----
 
 /home/steam/valheimserver/start_valheim.sh
-
+```sh
 #!/bin/bash
 export templdpath=$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH=./linux64:$LD_LIBRARY_PATH
@@ -15,7 +15,7 @@ export SteamAppId=892970
 ./valheim_server.x86_64 -name $displayname -port 2456 -nographics -batchmode -world $worldname -password $password
 
 export LD_LIBRARY_PATH=$templdpath
-
+```
 ---end file----
 
 
