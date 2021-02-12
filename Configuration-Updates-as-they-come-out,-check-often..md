@@ -28,7 +28,7 @@ changed to : KillSignal=SIGINT
 ---start file---
 
 /etc/systemd/system/valheimserver.service
-
+```sh
 [Unit]
 Description=Valheim Server
 Wants=network-online.target
@@ -49,6 +49,6 @@ WorkingDirectory=/home/steam/valheimserver
 LimitNOFILE=100000
 [Install]
 WantedBy=multi-user.target
-
+```
 
 ---end file---
