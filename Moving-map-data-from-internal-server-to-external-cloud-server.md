@@ -1,3 +1,5 @@
+Question: How would I go about running the server using a world I've uploaded that already exists?
+
 SFTP into your Server as steam (recommend using WINSCP)
 
 
