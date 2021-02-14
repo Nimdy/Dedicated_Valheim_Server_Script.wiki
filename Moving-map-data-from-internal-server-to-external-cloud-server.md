@@ -2,6 +2,13 @@ Question: How would I go about running the server using a world I've uploaded th
 
 SFTP into your Server as steam (recommend using WINSCP)
 
+default world file location: 
+
+/home/steam/.config/unity3d/IronGate/Valheim/worlds/
+or
+~/.config/unity3d/IronGate/Valheim/worlds/
+
+
 
 Copy your saved world information
 ```sh
