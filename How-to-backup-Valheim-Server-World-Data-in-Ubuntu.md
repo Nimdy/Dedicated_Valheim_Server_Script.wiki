@@ -22,7 +22,7 @@ vi /usr/local/bin/valheimbackup
 TODAY="$(date +%Y-%m-%d)"
 
 ## Clean up files older than 2 weeks. Create a new backup.
-find /var/Valheim-backup/ -mtime +14 -type f -delete
+find /home/steam/backups/ -mtime +14 -type f -delete
 
 ## Tar Section. Create a backup file, with the current date in its name.
 ## Add -h to convert the symbolic links into a regular files.
