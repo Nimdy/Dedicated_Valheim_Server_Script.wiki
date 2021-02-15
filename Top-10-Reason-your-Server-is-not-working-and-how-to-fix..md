@@ -5,7 +5,7 @@ After helping over 300 people setup there servers, here is the top 10 reasons th
 3.  AWS Networking Tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
 4.  Google Cloud networking not setup correctly.  Not tagging the VM resources with 2456, 2457, 2458 TCP/UDP ingress and egress
 5.  Azure not setting up networking correctly. Allowing 2456, 2457, 2458 TCP/UDP ports on firewall
-6.  DigitalOcean, not editing the 50-cloud-init.yaml and removing the private IP off eth0
+6.  DigitalOcean cannot connect to my server.
 __*DigitalOcean private IP and routing fix for Valheim: *__
 ```sh
 edit 50-cloud-init.yaml
