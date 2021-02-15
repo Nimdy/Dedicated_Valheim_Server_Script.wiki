@@ -1,0 +1,50 @@
+1. Configure Networking
+```sh
+* Once Ubuntu is up and ready, select it, and click the Networking tab. 
+```
+2. Networking tab, add firewall rule to allow ports 2456-2458.  (this will be all three ports)
+```sh
+* Open port 2456-2458 to enable Valheim clients access to the server.
+```
+```sh
+* Application: (Custom)
+* Protocol: TCP/UDP
+* Port Range: 2456-2458 
+```
+3. Also ensure SSH is added as well.
+```sh
+* Application: SSH
+* Protocol: TCP (default)
+* Port Range: 22 (default)
+```
+
+
+Azure:
+
+After creating your Azure VM, shutdown it down HARDCORE, just softly.
+
+* Go to "All resources"
+
+* Click the network card that is assigned to your server.
+
+* Click on "IP Addresses"
+
+* Enable "Public IP address"
+
+* Click on configuration of the public ip address.
+
+* Change the public ip address to static. IP address will be automatically assigned
+
+* Save settings and go back to All resources
+
+* Click on the network security group that is bound to the network card
+
+* Click on inbound security rules
+
+* Add: Any/2456, Any/2457, Any/2458
+
+* Click on outbound security rules
+
+* Add: Any/2456, Any/2457, Any/2458
+
+* Start your vm
