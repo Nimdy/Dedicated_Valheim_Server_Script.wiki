@@ -17,8 +17,42 @@ Will work
 
 2.  Server stats where less than 2 CPU and less than 4 GB RAM ( 100% success for starting on 4CPU / 8GB RAM)
 3.  AWS Networking Tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
+```sh
+----Configure Networking
+* Once Ubuntu is up and ready, select it, and click the Networking tab. 
+----Networking tab, add firewall rule to allow ports 2456-2458.  (this will be all three ports)
+* Open port 2456-2458 to enable Valheim clients access to the server.
+* Application: (Custom)
+* Protocol: TCP/UDP
+* Port Range: 2456-2458 
+----Also ensure SSH is added as well.
+* Application: SSH
+* Protocol: TCP (default)
+* Port Range: 22 (default)
+```
+
 4.  Google Cloud networking not setup correctly.  Not tagging the VM resources with 2456, 2457, 2458 TCP/UDP ingress and egress
+```sh
+I was bored so I did a non-listed tut for you. You're welcome!
+https://www.youtube.com/watch?v=aBlI5HzypkI&feature=youtu.be
+```
 5.  Azure not setting up networking correctly. Allowing 2456, 2457, 2458 TCP/UDP ports on firewall
+```sh
+* After creating your Azure VM, shutdown it down HARDCORE, just softly.
+* Go to "All resources"
+* Click the network card that is assigned to your server.
+* Click on "IP Addresses"
+* Enable "Public IP address"
+* Click on configuration of the public ip address.
+* Change the public ip address to static. IP address will be automatically assigned
+* Save settings and go back to All resources
+* Click on the network security group that is bound to the network card
+* Click on inbound security rules
+* Add: Any/2456, Any/2457, Any/2458
+* Click on outbound security rules
+* Add: Any/2456, Any/2457, Any/2458
+* Start your vm
+```
 6.  DigitalOcean cannot connect to my server.
 __*DigitalOcean private IP and routing fix for Valheim: *__
 ```sh
