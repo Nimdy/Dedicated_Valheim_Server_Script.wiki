@@ -1,3 +1,4 @@
+Updated:
 Please validate the script.... THIS IS A BETA!
 
 
@@ -29,7 +30,7 @@ find /home/steam/backups/ -mtime +14 -type f -delete
 ## Backup some system files, also the entire `/home` directory, etc.
 ## --exclude some directories, for example the the browser's cache, `.bash_history`, etc.
 tar zcvf "/home/steam/backups/valheim-backup-$TODAY.tgz" /home/steam/.config/unity3d/IronGate/Valheim/worlds/* 
-chown steam:steam valheim-backup-$TODAY.tgz
+chown steam:steam /home/steam/backups/valheim-backup-$TODAY.tgz
 ```
 
 Conduct manual backup
@@ -50,5 +51,3 @@ This is for nightly backups, if you want to increase or decrease time, research 
 ```
 
 
-
-I am in my Discord if you need anything...
