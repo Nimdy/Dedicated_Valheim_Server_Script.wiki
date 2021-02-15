@@ -1,6 +1,16 @@
 After helping over 300 people setup there servers, here is the top 10 reasons their servers did not work.
 
-1.  Password was less that 5 characters or password match public display name
+1.  Password was less that 5 characters or password match public display name; must be unique
+```sh
+Will not work:
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password awesomeserver
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1234
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 123
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 12
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password (NO FREAKING PASSWORD!!!!)
+```
+
 2.  Server stats where less than 2 CPU and less than 4 GB RAM ( 100% success for starting on 4CPU / 8GB RAM)
 3.  AWS Networking Tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
 4.  Google Cloud networking not setup correctly.  Not tagging the VM resources with 2456, 2457, 2458 TCP/UDP ingress and egress
