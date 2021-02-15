@@ -1,6 +1,6 @@
 Welcome to the Dedicated_Valheim_Server_Script wiki!
 
-[[Top 10 Reason your Valheim Server isnt working|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Top-10-Reason-your-Server-is-not-working-and-how-to-fix.]]
+[[Top 10 Reason your Valheim Server isnt working|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Top-10-Reason-your-Server-is-not-working-and-how-to-fix]]
 
 [[AWS and Azure Port Configurations|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/AWS-and-Azure-Valheim-Port-Configuration]]
 
