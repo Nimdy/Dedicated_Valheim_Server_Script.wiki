@@ -63,6 +63,17 @@ netplan apply
 reboot
 ```
 7.  Valheim Server not showing up in Steam Servers or Valheim Server: This is hit or miss. Do manual connections, it will work.
+```sh
+* Open Steam
+* Right click Valheim game logo
+* Select properties
+* Type in the launch options
+* +connect IPADDRESS:PORT
+* press X
+* Start Valheim
+* Select viking toon to play
+* Press start
+```
 8.  ---add more when stuff happens---
 9.  ---add more when stuff happens---
 10. ---add more when stuff happens---
