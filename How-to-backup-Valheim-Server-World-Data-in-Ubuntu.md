@@ -1,4 +1,4 @@
-Please validate the script
+Please validate the script.... THIS IS A BETA!
 
 
 
