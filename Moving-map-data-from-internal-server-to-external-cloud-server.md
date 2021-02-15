@@ -1,4 +1,5 @@
 Question: How would I go about running the server using a world I've uploaded that already exists?
+"Warning: renaming the save files to something other than the original name will break your world" -woutwoot
 
 SFTP into your Server as steam (recommend using WINSCP)
 
