@@ -55,7 +55,9 @@ To save you from all that hassle, use this site to quickly rename your Valheim w
 After you get your new .fwl file, just rename your .db filename and copy it together with your new .fwl into your worlds directory.
 
 Your world files are located at:
+
 windows: C:\Users\%username%\AppData\LocalLow\IronGate\Valheim\worlds
+
 linux: ~/.config/unity3d/IronGate/Valheim/worlds
 
 Enjoy the awesome game and have fun playing Valheim!
