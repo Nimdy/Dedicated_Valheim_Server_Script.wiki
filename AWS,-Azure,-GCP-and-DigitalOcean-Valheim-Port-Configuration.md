@@ -20,7 +20,7 @@
 
 
 Azure:
-
+```sh
 After creating your Azure VM, shutdown it down HARDCORE, just softly.
 
 * Go to "All resources"
@@ -48,3 +48,18 @@ After creating your Azure VM, shutdown it down HARDCORE, just softly.
 * Add: Any/2456, Any/2457, Any/2458
 
 * Start your vm
+```
+
+For GCP 
+```sh
+
+```
+
+DigitalOcean:
+```sh
+edit 50-cloud-init.yaml
+vi /etc/netplan/50-cloud-init.yaml
+remove private IP address on eth0 (might be 10.10.something - do not remove your public IP the same one you use to SSH into the server or access it)
+netplan apply
+reboot
+```
