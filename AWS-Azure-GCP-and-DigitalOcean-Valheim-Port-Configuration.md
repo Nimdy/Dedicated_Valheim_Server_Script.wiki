@@ -50,12 +50,15 @@ After creating your Azure VM, shutdown it down HARDCORE, just softly.
 * Start your vm
 ```
 
-For GCP 
-```sh
-https://www.youtube.com/watch?v=aBlI5HzypkI
-```
+For GCP:
+ 
+[![Thumbnail](https://img.youtube.com/vi/aBlI5HzypkI/0.jpg)](https://www.youtube.com/watch?v=aBlI5HzypkI)
+
 
 DigitalOcean:
+
+[![Thumbnail](https://img.youtube.com/vi/0YPLf7Bw5W4/0.jpg)](https://www.youtube.com/watch?v=0YPLf7Bw5W4)
+
 ```sh
 edit 50-cloud-init.yaml
 vi /etc/netplan/50-cloud-init.yaml
