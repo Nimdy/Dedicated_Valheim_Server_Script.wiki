@@ -16,6 +16,15 @@ Will work
 ```
 
 2.  Server stats where less than 2 CPU and less than 4 GB RAM ( 100% success for starting on 4CPU / 8GB RAM)
+```sh
+Will not work:
+1CPU 1GB RAM
+1CPU 2GB RAM
+1CPU 10000TB RAM
+
+Will work:
+2CPU+ 4GB+
+```
 3.  AWS Networking Tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
 ```sh
 ----Configure Networking
