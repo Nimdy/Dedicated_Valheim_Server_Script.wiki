@@ -67,7 +67,7 @@ netplan apply
 reboot
 ```
 
-Example:
+DigitalOcean Example:
 ```sh
     eth0:
         addresses:
