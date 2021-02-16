@@ -15,6 +15,10 @@ Will work
 ./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AweWorldServer -password SuperDuperPass
 ```
 
+If you made a mistake with this, edit the start_valheim.sh file, save it and restart Valheim services.
+```sh
+vi /home/steam/valheimserver/start_valheim.sh
+```
 2.  Server stats where less than 2 CPU and less than 4 GB RAM ( 100% success for starting on 4CPU / 8GB RAM)
 ```sh
 Will not work:
