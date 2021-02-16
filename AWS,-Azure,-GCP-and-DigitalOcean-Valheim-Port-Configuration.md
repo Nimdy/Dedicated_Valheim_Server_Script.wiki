@@ -52,7 +52,7 @@ After creating your Azure VM, shutdown it down HARDCORE, just softly.
 
 For GCP 
 ```sh
-
+https://www.youtube.com/watch?v=aBlI5HzypkI
 ```
 
 DigitalOcean:
