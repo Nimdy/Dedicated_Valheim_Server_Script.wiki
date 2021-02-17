@@ -59,18 +59,23 @@ vi /home/steam/valheimserver/start_valheim.sh
 
 ./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFile" -password "MyPassWord"
 ```
+10. Set Steam permissions to WorldNameFile.db WorldNameFile.fwl
+```sh
+sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db 
+sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl 
+```
 
-10. Start the Valheim Server service
+11. Start the Valheim Server service
 ```sh
 sudo systemctl start valheimserver.service
 ```
 
-11. Check to see if Valheim Server service started
+12. Check to see if Valheim Server service started
 ```sh
 sudo systemctl status valheimserver.service
 ```
 
-12. Conduct manual connection to Valheim Server (Currently Server listings in Steam or hit or miss)
+13. Conduct manual connection to Valheim Server (Currently Server listings in Steam or hit or miss)
 ```sh
 * Open Steam
 * Right Click Valheim Game Logo
