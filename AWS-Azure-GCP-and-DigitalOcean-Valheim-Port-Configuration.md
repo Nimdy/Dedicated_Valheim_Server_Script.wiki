@@ -1,7 +1,7 @@
 **AWS:**
 1. Configure Networking
 ```sh
-* Once Ubuntu is up and ready, select it, and click the Networking tab. 
+* Once Ubuntu is up and ready, select it, and click the Security tab. 
 ```
 2. Networking tab, add firewall rule to allow ports 2456-2458.  (this will be all three ports)
 ```sh
