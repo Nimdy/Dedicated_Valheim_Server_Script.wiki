@@ -4,6 +4,11 @@ Question: How would I go about running the server using a world I've uploaded th
 
 SFTP into your Server as steam (recommend using WINSCP)
 
+*This is based off the my script configurations for initial setup.
+*Default user is steam. If your user is different than steam use that username instead for permissions and folder locations
+*Default script is start_server.sh | My script is start_valheim.sh - Edit whatever your file is for starting your server.
+
+
 1. Stop Valheim Server Service
 ```sh
 sudo systemctl stop valheimserver.service
