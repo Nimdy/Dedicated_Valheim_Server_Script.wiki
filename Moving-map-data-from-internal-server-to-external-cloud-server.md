@@ -4,42 +4,86 @@ Question: How would I go about running the server using a world I've uploaded th
 
 SFTP into your Server as steam (recommend using WINSCP)
 
-default world file location: 
+1. Stop Valheim Server Service
+```sh
+sudo systemctl stop valheimserver.service
+```
 
+2.  Connect to you Ubuntu Server and copy over the two files required for the server to run your saved world.
+
+Recommend putting them into the /home/steam/
+```sh
+WorldNameFile.db
+WorldNameFile.swl
+```
+
+3. Navigate to Valheim server world folder location:
+
+Default world file location: 
+```sh
 /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 or
 ~/.config/unity3d/IronGate/Valheim/worlds/
-
-
-
-Copy your saved world information
-```sh
-/home/steam/Downloads/whateverworldname.db
-/home/steam/Downloads/whateverworldname.fwl
 ```
+
+4. Copy your saved world information
+```sh
+/home/steam/WorldNameFile.db
+/home/steam/WorldNameFile.fwl
+```
+
+5. Check to see what files already exist
 ```sh
 ls /home/steam/.config/unity3d/IronGate/Valheim/worlds
 ```
+
+6. Make a backup of the old files
 ```sh
-cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.dbOLDBAD
-cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.fwlOLDBAD
+cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.dbOLDBAD
+cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwlOLDBAD
 ```
+
+7. Remove old Valheim world data
 ```sh
 rm /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.db
 rm /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.fwl
 ```
+8. Copy over the world data files you want to run on your Valheim server.
 ```sh
-cp /home/steam/Downloads/whateverworldname.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/
-cp /home/steam/Downloads/whateverworldname.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/
+cp /home/steam/WorldNameFile.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/
+cp /home/steam/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 ```
-Make sure the configuration file reflects the worldname correctly
-
-/home/steam/valheimserver/start_valheim.sh
+9. Make sure start_valheim.sh configuration -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.
 ```sh
-./valheim_server.x86_64 -name steam -port 2456 -nographics -batchmode -world whateverworldname -password YourPass
+vi /home/steam/valheimserver/start_valheim.sh
+
+./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFile" -password "MyPassWord"
 ```
 
-start the server
+10. Start the Valheim Server service
+```sh
+sudo systemctl start valheimserver.service
+```
+
+11. Check to see if Valheim Server service started
+```sh
+sudo systemctl status valheimserver.service
+```
+
+12. Conduct manual connection to Valheim Server (Currently Server listings in Steam or hit or miss)
+```sh
+* Open Steam
+* Right Click Valheim Game Logo
+* Select Properties
+* Type in the Launch Options
+* +connect IPADDRESS:PORT
+* Press X
+* Start Valheim
+* Select Viking toon to play (game should go strait to Character select screen, not the main menu. If this happens... something is not correct...firewalls...Valheim server did not start correctly.... misconfiguration....)
+* Press Start
+* Start slaying Necks!!!
+```
+
 
 
 
