@@ -1,11 +1,13 @@
 ## TL;DR
 The server updates on its own when it is restarted. There are numerous ways to do this, but below we'll walk through backing up your data and restarting the server.
 
+## Detailed Guide
+
 ### 1. ssh into your Ubuntu VM
 
 ### 2. Stop the Valheim Server Service (MUST DO FIRST)
 
-In order to prevent data loss, stop your server using the command below:
+In order to help prevent data loss, stop your server using the command below:
 
 `sudo systemctl stop valheimserver.service`
 
