@@ -1,7 +1,9 @@
 ## Server Specific Questions
 
 ### How do I update my Valheim Server?
-The server updates whenever it's started. For a detailed walkthrough on updating your server see the wiki page: [How to Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
+The server updates whenever it's started. So you just need to stop & start the server/service.
+
+For a detailed walkthrough on updating your server see the wiki page: [How to Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
 ### How often does the server save?
 As of release v0.145.6 the server saves the data **every 20 mins by default**
