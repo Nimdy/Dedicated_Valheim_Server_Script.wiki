@@ -35,7 +35,8 @@ chown steam:steam /home/steam/backups/valheim-backup-$TODAY.tgz
 
 Conduct manual backup
 
-type ```sh
+type 
+```sh
 valheimbackup
 ```
 
