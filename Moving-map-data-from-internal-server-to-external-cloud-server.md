@@ -87,8 +87,9 @@ sudo systemctl status valheimserver.service
 
 
 
-Or try:
-# Not responsible for their script but it seems to work so far! Great job by them!!!
+# Or try:
+
+# Not responsible for their script but it seems to work if you need to rename your world data files! Great job by them!!!
 
 https://geekstrom.de/valheim/fwl/
 
