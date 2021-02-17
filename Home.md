@@ -11,6 +11,6 @@ https://valheimbugs.featureupvote.com/
 [[DigitalOcean, AWS, Azure and GCP Port Configurations|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/AWS-Azure-GCP-and-DigitalOcean-Valheim-Port-Configuration]]
 
 
-[[Migrate World Data from Server to Server |https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Moving-map-data-from-internal-server-to-external-cloud-server]]
+[[Migrate World Data from Server to Server |https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Migrate-Valheim-Map-Data-from-server-to-server]]
 
 [[Backing up Data manually|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-backup-Valheim-Server-World-Data-in-Ubuntu]]
