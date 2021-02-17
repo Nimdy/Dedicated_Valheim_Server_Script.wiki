@@ -18,6 +18,17 @@ At the end of line 8 you'll see `-password "**XXXXXX**"` replace XXXXXX (your cu
 
 Save & restart the `valheimserver` service.
 
+### How do I add an admin to my server?
+
+To add an admin, you need to add the user's steam id to the `adminlist.txt` file located in the `/home/steam/.config/unity3d/IronGate/Valheim` directory
+
+To do this, ssh into the server and use:
+```
+vi /home/steam/.config/unity3d/IronGate/Valheim/adminlist.txt
+```
+Add the player's Steam 64 id to the file and save. Restart the `valheimserver.service`
+
+
 ## General information
 
 ### How do I edit a file?
