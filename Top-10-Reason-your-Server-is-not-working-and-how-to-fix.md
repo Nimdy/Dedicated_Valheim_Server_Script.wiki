@@ -87,7 +87,13 @@ reboot
 * Select viking toon to play
 * Press start
 ```
-8.  ---add more when stuff happens---
+8.  "Incompatible Version" error - Updating your server 
+This error happens when the game client and server have mismatched versions.
+* Update the game client (via steam)
+* Update the server (restart the server) - Visit this link for details on [How To Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
+
+
+
 9.  ---add more when stuff happens---
 10. ---add more when stuff happens---
 
