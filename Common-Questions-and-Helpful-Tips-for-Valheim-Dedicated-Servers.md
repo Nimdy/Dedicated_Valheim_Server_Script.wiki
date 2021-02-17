@@ -1,0 +1,33 @@
+## Server Specific Questions
+
+### How do I update my Valheim Server?
+The server updates whenever it's started. For a detailed walkthrough on updating your server see the wiki page: [How to Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
+
+### How often does the server save?
+As of release v0.145.6 the server saves the data **every 20 mins by default**
+
+### How do I change my server password?
+Edit the `start_valheim.sh` file by using the command below:
+
+`vi /home/steam/valheimserver/start_valheim.sh`
+
+At the end of line 8 you'll see `-password "**XXXXXX**"` replace XXXXXX (your current password) with your new one. 
+
+Save & restart the `valheimserver` service.
+
+## General information
+
+### How do I edit a file?
+
+There's numerous ways to edit the files on the server. All of our examples and instructions edit via the terminal editor vi. Below are some basic references if you're unfamiliar with the vi editor. 
+
+* **Edit a file:** `vi /path/to/file.sh`
+* **Move within a file:** Arrow keys or press J (down), K (up), H (left), L (right)
+* **Insert or remove text within a file:** Press `i` to enter insert mode at your cursor, edit text normally. Hit the `esc` key when finished. 
+* **Save a file:** To save a file in vi hit `esc` to insure you're out of edit/insert mode, then type `:w!` and press enter.
+* **Exit a file:** To exit, hit `esc` until you're out of edit/insert mode, the type `:q!` to exit.
+* **Save & Exit a file:** Same as above, but combine the 2 commands and enter `:wq!` 
+
+### How do I connect via ssh?
+This is beyond the scope of this project, but you can check out [this guide from DigitalOcean.](https://www.digitalocean.com/docs/droplets/how-to/connect-with-ssh/)
+
