@@ -80,7 +80,7 @@ sudo systemctl start valheimserver.service
 sudo systemctl status valheimserver.service
 ```
 
-13. Conduct manual connection to Valheim Server (Currently Server listings in Steam or hit or miss)
+13. Conduct manual connection to Valheim Server (Currently Server listings in Steam are hit or miss -Known IronGate issue)
 ```sh
 * Open Steam
 * Right Click Valheim Game Logo
