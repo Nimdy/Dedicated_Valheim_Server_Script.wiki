@@ -6,6 +6,9 @@ The server updates whenever it's started. For a detailed walkthrough on updating
 ### How often does the server save?
 As of release v0.145.6 the server saves the data **every 20 mins by default**
 
+### Can I force the server to save?
+According to the patch notes for v0.145.6, any player on the admin list can open the console by hitting `f5` and type in `save` to trigger a world save.
+
 ### How do I change my server password?
 Edit the `start_valheim.sh` file by using the command below:
 
