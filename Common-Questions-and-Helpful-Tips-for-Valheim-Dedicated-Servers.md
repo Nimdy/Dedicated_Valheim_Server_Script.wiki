@@ -5,6 +5,20 @@ The server updates whenever it's started. So you just need to stop & start the s
 
 For a detailed walkthrough on updating your server see the wiki page: [How to Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
+### How do players connect to the server?
+v0.145.6 added a "Join IP" button to the community tab in-game. You can now just click that and enter your service IP:PORT
+
+Example: `123.123.123.4:2456` where `123.123.123.4` is your server IP and `2456` is the default server port. If you didn't tinker with this, use 2456.
+
+**To auto-connect to the game:**
+Open the Valheim page in steam (game no store) and click the gear icon > properties. On the bottom of the first page you should see **Launch Properties** with an input field. In that field enter:
+```
++connect 123.123.123.4:2456
+```
+Again, `123.123.123.4` should be replaced with your server IP. There's no save button in that window, so just click the X and run the game.
+
+When you launch the game everything will be the same, just choose your character and the game will automatically try to join the server. 
+
 ### How often does the server save?
 As of release v0.145.6 the server saves the data **every 20 mins by default**
 
