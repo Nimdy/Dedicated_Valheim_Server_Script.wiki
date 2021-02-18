@@ -13,8 +13,10 @@ To launch the menu system:
 # The Menu system provides the following:
 
 # System script that checks:
-* -- Display System Info
-* -- Display Network Info
+* * -- Display System Info
+* ----Displays all System Info to the user
+* * -- Display Network Info
+* ----Displays Network details about Valheim connected ports
 
 # Server Tools:
 * --Do Manual Backup
