@@ -19,6 +19,8 @@ Open the Valheim page in steam (game no store) and click the gear icon > propert
 ```
 Again, `123.123.123.4` should be replaced with your server IP. There's no save button in that window, so just click the X and run the game.
 
+![Screenshot of the Game Properties Tab](https://media.discordapp.net/attachments/775315445178695710/809837193233170502/unknown.png?width=724&height=517)
+
 When you launch the game everything will be the same, just choose your character and the game will automatically try to join the server. 
 
 ***
