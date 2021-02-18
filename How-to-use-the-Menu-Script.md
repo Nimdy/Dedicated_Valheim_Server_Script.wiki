@@ -10,25 +10,25 @@ To launch the menu system:
 ./menu
 ```
 
-The Menu system provides the following:
+# The Menu system provides the following:
 
-System script that checks:
--- Display System Info
--- Display Network Info
+# System script that checks:
+* -- Display System Info
+* -- Display Network Info
 
-Server Tools:
---Do Manual Backup
---Do Manual Restore | Make sure -world and whatever.db and whatever.fwl are the same
---Stop Valheim Server
---Start Valheim Server
---Restart Valheim Server
---Display Valheim Server Status
---Check for Official Valheim updates and apply them
+# Server Tools:
+* --Do Manual Backup
+* --Do Manual Restore | Make sure -world and whatever.db and whatever.fwl are the same
+* --Stop Valheim Server
+* --Start Valheim Server
+* --Restart Valheim Server
+* --Display Valheim Server Status
+* --Check for Official Valheim updates and apply them
 
-Server Install:
--- Install or Reinstall - Valheim Server
+# Server Install:
+* --Install or Reinstall - Valheim Server
 
-Tech Support Tools
---Display start_valheim.sh configuration
---Display Valheim Server Status
---Display Valheim World Data Folder
+# Tech Support Tools
+* --Display start_valheim.sh configuration
+* --Display Valheim Server Status
+* --Display Valheim World Data Folder
