@@ -1,12 +1,23 @@
+#### Table of contents
+* [How do I update my Valheim Server](#update) 
+* [How do players connect to the server](#connect) 
+* [How often does the server save?](#save-freq) 
+* [Can I force the server to save?](#force-save) 
+* [How do I change my server password](#password) 
+* [How do I add an admin to my server](#admin) 
+* [How do I edit a file](#file-edit) 
+* [How do I connect via ssh](#ssh) 
+
 ## Server Specific Questions
 
+<a name="update"></a>
 ### How do I update my Valheim Server?
 The server updates whenever it's started. So you just need to stop & start the server/service.
 
 For a detailed walkthrough on updating your server see the wiki page: [How to Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
 ***
-
+<a name="connect"></a>
 ### How do players connect to the server?
 v0.145.6 added a "Join IP" button to the community tab in-game. You can now just click that and enter your service IP:PORT
 
@@ -24,17 +35,17 @@ Again, `123.123.123.4` should be replaced with your server IP. There's no save b
 When you launch the game everything will be the same, just choose your character and the game will automatically try to join the server. 
 
 ***
-
+<a name="save-freq"></a>
 ### How often does the server save?
 As of release v0.145.6 the server saves the data **every 20 mins by default**
 
 ***
-
+<a name="force-save"></a>
 ### Can I force the server to save?
 According to the patch notes for v0.145.6, any player on the admin list can open the console by hitting `f5` and type in `save` to trigger a world save.
 
 ***
-
+<a name="password"></a>
 ### How do I change my server password?
 Edit the `start_valheim.sh` file by using the command below:
 
@@ -45,7 +56,7 @@ At the end of line 8 you'll see `-password "**XXXXXX**"` replace XXXXXX (your cu
 Save & restart the `valheimserver` service.
 
 ***
-
+<a name="admin"></a>
 ### How do I add an admin to my server?
 
 To add an admin, you need to add the user's steam id to the `adminlist.txt` file located in the `/home/steam/.config/unity3d/IronGate/Valheim` directory
@@ -58,7 +69,7 @@ Add the player's Steam 64 id to the file and save. Restart the `valheimserver.se
 
 
 ## General information
-
+<a name="file-edit"></a>
 ### How do I edit a file?
 
 There's numerous ways to edit the files on the server. All of our examples and instructions edit via the terminal editor vi. Below are some basic references if you're unfamiliar with the vi editor. 
@@ -71,7 +82,7 @@ There's numerous ways to edit the files on the server. All of our examples and i
 * **Save & Exit a file:** Same as above, but combine the 2 commands and enter `:wq!` 
 
 ***
-
+<a name="ssh"></a>
 ### How do I connect via ssh?
 This is beyond the scope of this project, but you can check out [this guide from DigitalOcean.](https://www.digitalocean.com/docs/droplets/how-to/connect-with-ssh/)
 
