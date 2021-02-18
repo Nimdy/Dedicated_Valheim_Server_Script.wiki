@@ -20,17 +20,28 @@ To launch the menu system:
 
 # Server Tools:
 * --Do Manual Backup
+* * Conduct manual backups of your .db and .fwl files
 * --Do Manual Restore | Make sure -world and whatever.db and whatever.fwl are the same
+* * Displays a list of all the times backups have been completed. Select the one you wish to restore.
 * --Stop Valheim Server
+* * Stop the Valheim Server Service
 * --Start Valheim Server
+* * Starts the Valheim Server Service
 * --Restart Valheim Server
+* * restarts the Valheim Server Service
 * --Display Valheim Server Status
+* * Displays the current status of the Valheim Server
 * --Check for Official Valheim updates and apply them
+* * Will compare your Valheim install with the Official Valheim install and if newer, installs!
 
 # Server Install:
 * --Install or Reinstall - Valheim Server
+* * Complete installation of the Valheim Server (NO MODS)
 
 # Tech Support Tools
 * --Display start_valheim.sh configuration
+* * Displays your configuration file for Valheim to start
 * --Display Valheim Server Status
+* * Displays your current Valheim Server Status
 * --Display Valheim World Data Folder
+* * Displays the files listed within the World Data Folder
