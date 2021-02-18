@@ -2,6 +2,8 @@
 Visit Valheims official bug tracker and server related issues:
 https://valheimbugs.featureupvote.com/
 
+**New:** [How to Use the Menu Script](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-use-the-Menu-Script)
+
 [[Top 10 Reason your Valheim Server isnt working|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Top-10-Reason-your-Server-is-not-working-and-how-to-fix]]
 
 [How To Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
