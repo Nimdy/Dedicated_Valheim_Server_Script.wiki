@@ -29,10 +29,10 @@ Will not work:
 Will work:
 2CPU+ 4GB+
 ```
-3.  AWS Networking Tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
+3.  AWS Security tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
 ```sh
 ----Configure Networking
-* Once Ubuntu is up and ready, select it, and click the Networking tab. 
+* Once Ubuntu is up and ready, select it, and click the Security tab. 
 ----Networking tab, add firewall rule to allow ports 2456-2458.  (this will be all three ports)
 * Open port 2456-2458 to enable Valheim clients access to the server.
 * Application: (Custom)
