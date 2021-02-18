@@ -1,4 +1,4 @@
-After helping over 300 people setup there servers, here is the top 10 reasons their servers did not work.
+After helping over 600 people setup there servers, here is the top 10 reasons their servers did not work.
 
 1.  Password was less that 5 characters or password match public display name; must be unique and not special characters ( ! @ # $ %..etc)
 ```sh
