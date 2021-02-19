@@ -19,7 +19,7 @@ sudo systemctl stop valheimserver.service
 Recommend putting them into the /home/steam/
 ```sh
 WorldNameFile.db
-WorldNameFile.swl
+WorldNameFile.fwl
 ```
 
 3. Navigate to Valheim server world folder location:
