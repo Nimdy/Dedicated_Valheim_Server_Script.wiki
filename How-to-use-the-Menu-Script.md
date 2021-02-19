@@ -1,4 +1,5 @@
 The new menu system provides all types of awesome features and was designed to help all levels of Linux experienced users.
+[![Thumbnail](https://img.youtube.com/vi/eW6Zi76Qymw/0.jpg)](https://www.youtube.com/watch?v=eW6Zi76Qymw)
 
 Change into the directory the script is found.
 ```sh
