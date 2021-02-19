@@ -87,3 +87,22 @@ reboot
         addresses:                        <---Do not Touch
         - 10.114.0.9/20                   <---Do not Touch
 ```
+
+
+# Home PFSENSE:
+
+**Log into pfSense**
+**Click on Firewall and NAT from the dropdown**
+**Click on the Add button**
+**Configure the following settings:**
+
+* - Interface: WAN
+* - Protocol: TCP/UDP <--- Very important!!
+* - Destination: WAN Address
+* - Destination Port Range: From: Other 2456 To: Other 2458
+* - Redirect Target IP: Insert local IP of Valheim server
+* - Redirect Tartet Port: Other 2456
+* - Description: Valheim Server
+
+**Click Save**
+**Click Apply Settings**
