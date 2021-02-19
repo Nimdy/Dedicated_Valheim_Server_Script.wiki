@@ -1,5 +1,10 @@
 The new menu system provides all types of awesome features and was designed to help all levels of Linux experienced users.
 
+Change into the directory the script is found.
+```sh
+cd /opt/Dedicated_Valheim_Server_Script
+```
+
 Make sure to change permissions on the menu system, so it can execute.
 ```sh 
 chmod +x menu.sh
