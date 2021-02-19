@@ -37,8 +37,8 @@
 * Advanced Building Mode
 
 
-And much much more?!?!
+# And much much more?!?!
 
-Then head over to https://github.com/nxPublic/ValheimPlus and get your mod on!
+# Then head over to https://github.com/nxPublic/ValheimPlus and get your mod on!
 
-Happy Gaming!
+# Happy Gaming!
