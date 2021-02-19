@@ -1,3 +1,6 @@
+Test your ports after you have set everything up with: https://geekstrom.de/valheim/check/
+
+
 **AWS:**
 1. Configure Networking
 ```sh
