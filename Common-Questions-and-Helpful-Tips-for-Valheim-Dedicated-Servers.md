@@ -91,8 +91,8 @@ This is beyond the scope of this project, but you can check out [this guide from
 ```sh
 Test results from lab environment
 * Software: Linux Server distro.
-* Hardware: 1CPU 1GB RAM 4GB Storage
-* Recommended: 4CPU+ 16GB RAM 256GB Storage
+* Minimal Hardware: 1CPU 1GB RAM 4GB Storage (STUFF WILL BREAK but it will start... for how long... results will vary )
+* Recommended Hardware: 4CPU+ 16GB RAM 256GB Storage
 --------------------------------------------
 1-3  players 1 CPU 1GB RAM 4GB Storage    (using cloud services will be hit or miss to keep server running)
 2-5  players 2 CPU 4GB    RAM 64GB  Storage 
