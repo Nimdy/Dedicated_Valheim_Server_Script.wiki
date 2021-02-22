@@ -1,86 +1,116 @@
 Question: How would I go about running the server using a world I've uploaded that already exists?
+Question: How do I import my saved world into a dedicated server?
+Question: How can I use my saved worlds and play with them on a different server?
 
 "Warning: renaming the save files to something other than the original name will break your world" -woutwoot
 
 SFTP into your Server as steam (recommend using WINSCP)
-
 *This is based off the my script configurations for initial setup.
 *Default user is steam. If your user is different than steam use that username instead for permissions and folder locations
 *Default script is start_server.sh | My script is start_valheim.sh - Edit whatever your file is for starting your server.
+*Advance users - use whatever method you want. Folder locations are listed below.
 
+Before you move your old world data, you need to stop the Valheim Server Service.
+This should be completed on both servers. 
 
-1. Stop Valheim Server Service
+1. Stop Valheim Server Service on OLD and NEW Valheim servers via SSH
 ```sh
 sudo systemctl stop valheimserver.service
 ```
 
-2.  Connect to you Ubuntu Server and copy over the two files required for the server to run your saved world.
-
-Recommend putting them into the /home/steam/
+2. Locate your old map data on OLD server via SSH
 ```sh
-WorldNameFile.db
-WorldNameFile.fwl
+cd /home/steam/.config/unity3d/IronGate/Valheim/worlds/
+or
+cd ~/.config/unity3d/IronGate/Valheim/worlds/
+```
+-Display files within the worlds directory via SSH
+```sh
+ls -lisa /home/steam/.config/unity3d/IronGate/Valheim/worlds/
+or
+ls -lisa ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-3. Navigate to Valheim server world folder location:
+3. Connect to you Ubuntu Server with WINSCP.
+DigitalOcean:
+https://winscp.net/eng/docs/guide_digitalocean
+AWS:
+https://winscp.net/eng/docs/guide_amazon_ec2
+Azure:
+https://winscp.net/eng/docs/guide_microsoft_azure
+GCP:
+https://winscp.net/eng/docs/guide_google_compute_engine
 
-Default world file location: 
+4. Turn on show hidden files and folder while utilizing WINSCP
+```sh
+* Open the WinSCP program.
+* From the menu bar at the top the screen select Options then Preferences.
+* Select Panels from the left column.
+* Tick to Show hidden files.
+```
+
+5. While connected to your OLD server, utilizing WINSCP
+```sh
+Navigate to the Valheim directory:
+/home/steam/.config/unity3d/IronGate/Valheim/worlds/
+```
+
+6. Drag and drop both whateverYourWorldNameFileIs.db and whateverYourWorldNameFileIs.fwl to your desktop
+
+7. While connected to your NEW server, utilizing WINSCP - locate and change directories to
 ```sh
 /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 or
 ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-4. Copy your saved world information
+8. Drag and drop both whateverYourWorldNameFileIs.db and whateverYourWorldNameFileIs.fwl into your NEW server
 ```sh
-/home/steam/WorldNameFile.db
-/home/steam/WorldNameFile.fwl
+/home/steam/.config/unity3d/IronGate/Valheim/worlds/
+or
+~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-5. Check to see what files already exist
+9. Set Steam permissions to whateverYourWorldNameFileIs.db whateverYourWorldNameFileIs.fwl on NEW server via SSH
 ```sh
-ls /home/steam/.config/unity3d/IronGate/Valheim/worlds
+sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverYourWorldNameFileIs.db    #<---type your info
+sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverYourWorldNameFileIs.fwl   #<---type your info
 ```
 
-6. Make a backup of the old files
+10. Make a backup of the old world files on the NEW server via SSH
 ```sh
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.dbOLDBAD
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwlOLDBAD
 ```
 
-7. Remove old Valheim world data
-```sh
-rm /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.db
-rm /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverworldname.fwl
-```
-8. Copy over the world data files you want to run on your Valheim server.
-```sh
-cp /home/steam/WorldNameFile.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/
-cp /home/steam/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/
-```
-9. Make sure start_valheim.sh configuration -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.
+11. Make sure start_valheim.sh configuration -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.
 ```sh
 vi /home/steam/valheimserver/start_valheim.sh
 
-./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFile" -password "MyPassWord"
-```
-10. Set Steam permissions to WorldNameFile.db WorldNameFile.fwl
-```sh
-sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db 
-sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl 
+How to edit and save a file in Linux with VI:
+https://linuxize.com/post/how-to-save-file-in-vim-quit-editor/
+
+
+Example:
+./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFileOLDNAME" -password "MyPassWord"
+Change to:
+./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFileNEWNAME" -password "MyPassWord"
+
+Save File and Exit VI
 ```
 
-11. Start the Valheim Server service
+
+12. Start the Valheim Server service
 ```sh
 sudo systemctl start valheimserver.service
 ```
 
-12. Check to see if Valheim Server service started
+13. Check to see if Valheim Server service started
 ```sh
 sudo systemctl status valheimserver.service
 ```
 
-13. Conduct manual connection to Valheim Server (Currently Server listings in Steam are hit or miss -Known IronGate issue)
+14. Conduct manual connection to Valheim Server (Currently Server listings in Steam are hit or miss -Known IronGate issue)
 ```sh
 * Open Steam
 * Right Click Valheim Game Logo
@@ -97,7 +127,7 @@ sudo systemctl status valheimserver.service
 
 
 
-# Or try:
+# If you want to change the old server world name try the steps below before uploading to NEW SERVER:
 
 # Not responsible for their script but it seems to work if you need to rename your world data files! Great job by them!!!
 
