@@ -77,27 +77,49 @@ sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/whate
 sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverYourWorldNameFileIs.fwl   #<---type your info
 ```
 
-10. Make a backup of the old world files on the NEW server via SSH
+10. Make a backup of the old world files on the NEW server via SSH (If you want)
 ```sh
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.dbOLDBAD
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwlOLDBAD
 ```
 
-11. Make sure start_valheim.sh configuration -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.
+11. Make sure edit start_valheim.sh configuration file.  -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.
 ```sh
 vi /home/steam/valheimserver/start_valheim.sh
-
+```
 How to edit and save a file in Linux with VI:
 https://linuxize.com/post/how-to-save-file-in-vim-quit-editor/
 
-
 Example:
+```sh
+#!/bin/bash
+export templdpath=$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=./linux64:$LD_LIBRARY_PATH
+export SteamAppId=892970
+
+# Tip: Make a local copy of this script to avoid it being overwritten by steam.
+# NOTE: You need to make sure the ports 2456-2458 is being forwarded to your server through your local router & firewall.
+
 ./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFileOLDNAME" -password "MyPassWord"
-Change to:
+
+export LD_LIBRARY_PATH=$templdpath
+```
+**Change to:**
+```sh
+#!/bin/bash
+export templdpath=$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=./linux64:$LD_LIBRARY_PATH
+export SteamAppId=892970
+
+# Tip: Make a local copy of this script to avoid it being overwritten by steam.
+# NOTE: You need to make sure the ports 2456-2458 is being forwarded to your server through your local router & firewall.
+
 ./valheim_server.x86_64 -name "My Valheim Server Public Display" -port 2456 -nographics -batchmode -world "WorldNameFileNEWNAME" -password "MyPassWord"
 
-Save File and Exit VI
+export LD_LIBRARY_PATH=$templdpath
 ```
+**Save File and Exit VI**
+
 
 
 12. Start the Valheim Server service
