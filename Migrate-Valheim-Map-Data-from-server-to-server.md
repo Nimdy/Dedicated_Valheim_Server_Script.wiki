@@ -91,7 +91,7 @@ cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl /home/s
 ```sh
 vi /home/steam/valheimserver/start_valheim.sh
 ```
-_How to edit and save a file in Linux with VI:_
+_How to edit and save a file in Linux with vi:_
 _https://linuxize.com/post/how-to-save-file-in-vim-quit-editor/_
 
 **Example:**
@@ -122,7 +122,7 @@ export SteamAppId=892970
 
 export LD_LIBRARY_PATH=$templdpath
 ```
-**Save File and Exit VI**
+**Save File and Exit vi**
 
 
 
