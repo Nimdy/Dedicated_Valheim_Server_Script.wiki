@@ -13,12 +13,12 @@ SFTP into your Server as steam (recommend using WINSCP)
 Before you move your old world data, you need to stop the Valheim Server Service.
 This should be completed on both servers. 
 
-1. Stop Valheim Server Service on OLD and NEW Valheim servers via SSH
+**1. Stop Valheim Server Service on OLD and NEW Valheim servers via SSH**
 ```sh
 sudo systemctl stop valheimserver.service
 ```
 
-2. Locate your old map data on OLD server via SSH
+**2. Locate your old map data on OLD server via SSH**
 ```sh
 cd /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 or
@@ -31,7 +31,7 @@ or
 ls -lisa ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-3. Connect to you Ubuntu Server with WINSCP.
+**3. Connect to you Ubuntu Server with WINSCP.**
 DigitalOcean:
 https://winscp.net/eng/docs/guide_digitalocean
 AWS:
@@ -41,7 +41,7 @@ https://winscp.net/eng/docs/guide_microsoft_azure
 GCP:
 https://winscp.net/eng/docs/guide_google_compute_engine
 
-4. Turn on show hidden files and folder while utilizing WINSCP
+**4. Turn on show hidden files and folder while utilizing WINSCP**
 ```sh
 * Open the WinSCP program.
 * From the menu bar at the top the screen select Options then Preferences.
@@ -49,48 +49,48 @@ https://winscp.net/eng/docs/guide_google_compute_engine
 * Tick to Show hidden files.
 ```
 
-5. While connected to your OLD server, utilizing WINSCP
+**5. While connected to your OLD server, utilizing WINSCP**
 ```sh
 Navigate to the Valheim directory:
 /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-6. Drag and drop both whateverYourWorldNameFileIs.db and whateverYourWorldNameFileIs.fwl to your desktop
+**6. Drag and drop both whateverYourWorldNameFileIs.db and whateverYourWorldNameFileIs.fwl to your desktop**
 
-7. While connected to your NEW server, utilizing WINSCP - locate and change directories to
+**7. While connected to your NEW server, utilizing WINSCP - locate and change directories to**
 ```sh
 /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 or
 ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-8. Drag and drop both whateverYourWorldNameFileIs.db and whateverYourWorldNameFileIs.fwl into your NEW server
+**8. Drag and drop both whateverYourWorldNameFileIs.db and whateverYourWorldNameFileIs.fwl into your NEW server**
 ```sh
 /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 or
 ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
-9. Set Steam permissions to whateverYourWorldNameFileIs.db whateverYourWorldNameFileIs.fwl on NEW server via SSH
+**9. Set Steam permissions to whateverYourWorldNameFileIs.db whateverYourWorldNameFileIs.fwl on NEW server via SSH**
 ```sh
 sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverYourWorldNameFileIs.db    #<---type your info
 sudo chown steam:steam /home/steam/.config/unity3d/IronGate/Valheim/worlds/whateverYourWorldNameFileIs.fwl   #<---type your info
 ```
 
-10. Make a backup of the old world files on the NEW server via SSH (If you want)
+**10. Make a backup of the old world files on the NEW server via SSH (If you want)**
 ```sh
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.dbOLDBAD
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwlOLDBAD
 ```
 
-11. Make sure edit start_valheim.sh configuration file.  -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.
+**11. Make sure edit start_valheim.sh configuration file.  -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.**
 ```sh
 vi /home/steam/valheimserver/start_valheim.sh
 ```
-How to edit and save a file in Linux with VI:
-https://linuxize.com/post/how-to-save-file-in-vim-quit-editor/
+_How to edit and save a file in Linux with VI:_
+_https://linuxize.com/post/how-to-save-file-in-vim-quit-editor/_
 
-Example:
+**Example:**
 ```sh
 #!/bin/bash
 export templdpath=$LD_LIBRARY_PATH
@@ -122,17 +122,17 @@ export LD_LIBRARY_PATH=$templdpath
 
 
 
-12. Start the Valheim Server service
+**12. Start the Valheim Server service**
 ```sh
 sudo systemctl start valheimserver.service
 ```
 
-13. Check to see if Valheim Server service started
+**13. Check to see if Valheim Server service started**
 ```sh
 sudo systemctl status valheimserver.service
 ```
 
-14. Conduct manual connection to Valheim Server (Currently Server listings in Steam are hit or miss -Known IronGate issue)
+**14. Conduct manual connection to Valheim Server (Currently Server listings in Steam are hit or miss -Known IronGate issue)**
 ```sh
 * Open Steam
 * Right Click Valheim Game Logo
