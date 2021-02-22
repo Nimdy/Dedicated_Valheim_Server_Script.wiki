@@ -86,3 +86,18 @@ There's numerous ways to edit the files on the server. All of our examples and i
 ### How do I connect via ssh?
 This is beyond the scope of this project, but you can check out [this guide from DigitalOcean.](https://www.digitalocean.com/docs/droplets/how-to/connect-with-ssh/)
 
+  
+*Nerd Stats:
+```sh
+Test results from lab environment
+* Software: Linux Server distro.
+* Hardware: 1CPU 1GB RAM 4GB Storage
+* Recommended: 4CPU+ 16GB RAM 256GB Storage
+--------------------------------------------
+1-3  players 1 CPU 1GB RAM 4GB Storage    (using cloud services will be hit or miss to keep server running)
+2-5  players 2 CPU 4GB    RAM 64GB  Storage 
+5-7  players 3 CPU 6GB    RAM 100GB Storage
+8-10 players 4 CPU 8-16GB RAM 256GB Storage (16GB RAM+ for larger servers)
+Network Connection 5 players 10MBps (up/down) Latency 1-20ms
+```
+  
