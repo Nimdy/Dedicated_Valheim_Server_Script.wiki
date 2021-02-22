@@ -32,12 +32,16 @@ ls -lisa ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
 
 **3. Connect to you Ubuntu Server with WINSCP.**
+
 DigitalOcean:
 https://winscp.net/eng/docs/guide_digitalocean
+
 AWS:
 https://winscp.net/eng/docs/guide_amazon_ec2
+
 Azure:
 https://winscp.net/eng/docs/guide_microsoft_azure
+
 GCP:
 https://winscp.net/eng/docs/guide_google_compute_engine
 
