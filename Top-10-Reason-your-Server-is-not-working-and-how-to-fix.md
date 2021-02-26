@@ -67,6 +67,11 @@ https://www.youtube.com/watch?v=aBlI5HzypkI&feature=youtu.be
 * Start your vm
 ```
 6.  DigitalOcean cannot connect to my server.
+DigitalOcean walkthrough:
+https://www.digitalocean.com/docs/networking/firewalls/how-to/configure-rules/#:~:text=To%20manage%20a%20firewall's%20rules,restricted%20again%20with%20other%20rules.
+
+If this doesnt work, just NUKE IT!
+
 __*DigitalOcean private IP and routing fix for Valheim: *__
 ```sh
 edit 50-cloud-init.yaml
