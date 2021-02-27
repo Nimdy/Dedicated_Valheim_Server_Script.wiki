@@ -17,7 +17,7 @@ chmod +x menu.sh
 
 To launch the menu system:
 ```sh
-./menu
+./menu.sh
 ```
 
 # The Menu system provides the following:
