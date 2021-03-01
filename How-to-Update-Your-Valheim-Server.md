@@ -3,6 +3,8 @@ The server updates on its own when it is restarted. There are numerous ways to d
 
 ## Detailed Guide
 
+### You can update your server through the Menu System script or by following the information below
+
 ### 1. ssh into your Ubuntu VM
 
 ### 2. Stop the Valheim Server Service (MUST DO FIRST)
