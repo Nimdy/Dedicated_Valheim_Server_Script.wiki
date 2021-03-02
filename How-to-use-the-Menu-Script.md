@@ -20,13 +20,10 @@ To launch the menu system:
 ./menu.sh
 ```
 
-# The Menu system provides the following:
+# The Menu system provides a quick and easy way for you to manage your Valheim Dedicated Server
 
 # System script that checks:
-* -- Display System Info
-* * ----Displays all System Info to the user
-* -- Display Network Info
-* * ----Displays Network details about Valheim connected ports
+
 
 # Server Tools:
 * --Do Manual Backup
@@ -43,6 +40,14 @@ To launch the menu system:
 * * Displays the current status of the Valheim Server
 * --Check for Official Valheim updates and apply them
 * * Will compare your Valheim install with the Official Valheim install and if newer, installs!
+* --Change Public Display Name 
+* * Modify Valheim public display name by editing start_valheim.sh configuration file
+* --Change Default Server Port
+* * Modify default server port by editing start_valheim.sh configuration file
+* --Change Local World Name
+* * Modify local world name by editing start_valheim.sh configuration file
+* --Change Server Access Password
+* * Modify server access password by editing start_valheim.sh configuration file
 
 # Server Install:
 * --Install or Reinstall - Valheim Server
@@ -55,3 +60,18 @@ To launch the menu system:
 * * Displays your current Valheim Server Status
 * --Display Valheim World Data Folder
 * * Displays the files listed within the World Data Folder
+* -- Display System Info
+* * Displays all System Info: Build Information, CPU, RAM and additional information
+* -- Display Network Info
+* * Displays Network details in relationship to Valheim only connected ports
+
+
+
+
+Future plans: 
+Add Cron Job menu (list current crons, add/remove)
+Add mod support (which mod source... unknown)
+Add custom graphics for game
+Add Web GUI
+Add Different Games
+Add my face with photoshop, so I look better
