@@ -69,9 +69,9 @@ To launch the menu system:
 
 
 Future plans: 
-Add Cron Job menu (list current crons, add/remove)
-Add mod support (which mod source... unknown)
-Add custom graphics for game
-Add Web GUI
-Add Different Games
-Add my face with photoshop, so I look better
+* Add Cron Job menu (list current crons, add/remove)
+* Add mod support (which mod source... unknown)
+* Add custom graphics for game
+* Add Web GUI
+* Add Different Games
+* Add my face with photoshop, so I look better
