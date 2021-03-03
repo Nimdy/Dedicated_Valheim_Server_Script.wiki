@@ -16,7 +16,7 @@ Make sure to change permissions on the menu system, so it can execute.
 chmod +x menu.sh
 ```
 
-To launch the menu system:
+To launch the menu system: (As root or sudo -i)
 ```sh
 ./menu.sh
 ```
