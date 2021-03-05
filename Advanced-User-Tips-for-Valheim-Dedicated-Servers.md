@@ -5,6 +5,8 @@ The menu system now has shortcuts thanks to the input from Lightkiwi
 Menu Shortcuts:
 _This shortcuts will not ask you for confirmation - beware_
 
+Be sure to still use sudo... unless you know what you are doing and how to fix the issues that might happen
+
 Start Valheim Service
 ```sh
 yes | ./menu.sh start
