@@ -15,6 +15,10 @@ SFTP into your Server as steam (recommend using WINSCP)
 Before you move your old world data, you need to stop the Valheim Server Service.
 This should be completed on both servers. 
 
+
+[![Thumbnail](https://img.youtube.com/vi/wdZWxvvWcZ8/0.jpg)](https://www.youtube.com/watch?v=wdZWxvvWcZ8)
+
+
 **1. Stop Valheim Server Service on OLD and NEW Valheim servers via SSH**
 ```sh
 sudo systemctl stop valheimserver.service
