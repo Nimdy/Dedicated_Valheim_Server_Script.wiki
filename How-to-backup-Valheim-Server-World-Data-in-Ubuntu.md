@@ -44,11 +44,19 @@ Now to set automatically.... which I dont know if this is bad or good but whatev
 
 Make a crontab: 
 
-This is for nightly backups, if you want to increase or decrease time, research making crontabs....
 
+This is for hourly backups
+```sh
+0 * * * * /usr/local/bin/valheimbackup > /var/log/valheimbackup-cron.log 2>&1
+```
+
+This is for nightly backups, if you want to increase or decrease time, research making crontabs....
 
 ```sh
  15 1 * * * /usr/local/bin/valheimbackup > /var/log/valheimbackup-cron.log 2>&1
 ```
 
+If you want more examples:
+
+https://crontab.guru/examples.html
 
