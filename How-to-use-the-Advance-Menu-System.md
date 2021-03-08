@@ -1,1 +1,95 @@
-Talk about gud stuff
+
+1. Login to you Ubuntu Box as Root(this will be last time you do this).
+```sh
+Use putty or a terminal that you like
+```
+
+2. Create a new sudo(adminstrator) account
+```sh
+adduser WhateverNameYouWant
+```
+
+3. Make the new user a sudoer
+```sh
+usermod -aG sudo WhateverNameYouMade
+```
+
+4. Switch to your new user and make sure everything works
+```sh
+su - WhateverNameYouMade
+```
+```sh
+enter your password
+```
+5. See if your new account is a sudoer
+```sh
+sudo whoami
+```
+```sh
+You should see something like this
+WhateverNameYouMade@ubuntu-s-2vcpu-4gb-lon1-01:~$ sudo whoami
+[sudo] password for WhateverNameYouMade:
+root
+```
+6. Done with that. 
+
+7. Now let's prevent root from SSH, so you cant be hacked from the evil interwebs
+```sh
+sudo nano /etc/ssh/sshd_config
+```
+change
+```sh
+#LoginGraceTime 2m
+PermitRootLogin Yes
+#StrictModes yes
+#MaxAuthTries 6
+#MaxSessions 10
+```
+to
+```sh
+#LoginGraceTime 2m
+PermitRootLogin No
+#StrictModes yes
+#MaxAuthTries 6
+#MaxSessions 10
+```
+Save
+```sh
+CTRL+o (press enter) CTRL+x to exit
+``` 
+
+8. Restart SSH Service
+```sh
+sudo service ssh restart
+```
+
+Now people can not use bots to attempt to guess your root password via SSH.  If you still need to switch to root later, you can but your new account can do everything root does because it will act as root.  If you forget your new account password, you will need to recover it through your cloud server provider(normally they have a root recovery password)
+
+9. Now SSH into your Ubuntu Server with your new account. 
+
+
+
+
+Install CockPit
+```sh
+sudo apt install cockpit -y
+```
+Start Cockpit Service
+```sh
+sudo systemctl start cockpit
+```
+Check the Cockpit Service
+```sh
+sudo systemctl status cockpit
+```
+
+Install Fail2Ban
+
+```sh
+sudo apt install fail2ban
+```
+
+
+If you want more Documentations:
+https://linuxize.com/post/install-configure-fail2ban-on-ubuntu-20-04/
+
