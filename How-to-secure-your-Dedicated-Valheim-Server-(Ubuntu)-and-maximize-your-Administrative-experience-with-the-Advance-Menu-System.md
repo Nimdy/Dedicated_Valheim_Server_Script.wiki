@@ -65,7 +65,11 @@ sudo service ssh restart
 
 Now people can not use bots to attempt to guess your root password via SSH.  If you still need to switch to root later, you can but your new account can do everything root does because it will act as root.  If you forget your new account password, you will need to recover it through your cloud server provider(normally they have a root recovery password)
 
-9. Now SSH into your Ubuntu Server with your new account. 
+9. From here on out, please SSH into your Ubuntu Server with your new account. 
+
+If you want to harden your Ubuntu Server even more, feel free to follow this awesome guide here:  
+
+[https://www.informaticar.net/security-hardening-ubuntu-20-04/](https://www.informaticar.net/security-hardening-ubuntu-20-04/)
 
 
 
