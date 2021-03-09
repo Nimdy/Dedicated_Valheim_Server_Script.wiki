@@ -1,5 +1,23 @@
 After helping over 600 people setup there servers, here is the top 10 reasons their servers did not work.
 
+TL:DR
+
+* You do not have enough system resources to run the game and a server. Min requirements are 2CPU and 4GB RAM.  If you happen to get the game to run... it will only last a few moments.
+
+* Your server password matches a name in your public display name. Your server password must be unique.
+
+* You did not install the game with root or a proper sudoer
+
+* You are installing from a Ubuntu ISO and not from a Cloud Service provider.  Additional steps are required. Google How to install steamcmd on Ubuntu 20.04 and How to install steam on Ubuntu 20.04 before launching the script.  We did not add this because most of the users are installing in a Cloud environment.
+
+* Your firewall rules are not setup correctly. Read the WIKI on how to complete this.  https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/AWS-Azure-GCP-and-DigitalOcean-Valheim-Port-Configuration
+
+
+
+
+
+
+
 1.  Password was less that 5 characters or password match public display name; must be unique and not special characters ( ! @ # $ %..etc)
 ```sh
 Will not work:
