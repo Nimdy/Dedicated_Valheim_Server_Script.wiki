@@ -1,4 +1,6 @@
 
+Root should never be allowed to SSH into your server. So let's take some simple steps in preventing this and adding a layer of security to your Valheim Server.
+
 1. Login to you Ubuntu Box as Root(this will be last time you do this).
 ```sh
 Use putty or a terminal that you like
@@ -63,7 +65,7 @@ CTRL+o (press enter) CTRL+x to exit
 sudo service ssh restart
 ```
 
-Now people can not use bots to attempt to guess your root password via SSH.  If you still need to switch to root later, you can but your new account can do everything root does because it will act as root.  If you forget your new account password, you will need to recover it through your cloud server provider(normally they have a root recovery password)
+Now bots attempting to guess your root password via SSH, will be banned after a few failed attempts.  If you still need to switch to root later, you can but your new account can do everything root does because it will act as root.  If you forget your new account password, you will need to recover it through your cloud server provider(normally they have a root recovery password)
 
 9. From here on out, please SSH into your Ubuntu Server with your new account. 
 
