@@ -1,5 +1,9 @@
 Add more advance stuff
 
+Terraforming your AWS instance:
+
+***
+
 
 If you wish to terraform your AWS instance please use Falkon's script:
 "This repository is to build a Valheim Dedicated Server from Amazon Web Services. We assume you know how to use Amazon Web Services.
