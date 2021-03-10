@@ -6,7 +6,7 @@ https://valheimbugs.featureupvote.com/
 
 [[Top 10 Reason your Valheim Server isnt working|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Top-10-Reason-your-Server-is-not-working-and-how-to-fix]]
 
-[[How to Secure your Valheim Server|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-secure-your-Dedicated-Valheim-Server-(Ubuntu)-and-maximize-your-Administrative-experience-with-the-Advance-Menu-System0]]
+[[How to Secure your Valheim Server|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-secure-your-Dedicated-Valheim-Server-(Ubuntu)-and-maximize-your-Administrative-experience-with-the-Advance-Menu-System]]
 
 [How To Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
