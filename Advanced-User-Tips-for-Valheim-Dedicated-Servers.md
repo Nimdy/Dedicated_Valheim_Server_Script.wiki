@@ -1,4 +1,6 @@
-Add more advance stuff
+* Terraforming
+* Menu shortcut commands
+
 
 Terraforming your AWS instance:
 
