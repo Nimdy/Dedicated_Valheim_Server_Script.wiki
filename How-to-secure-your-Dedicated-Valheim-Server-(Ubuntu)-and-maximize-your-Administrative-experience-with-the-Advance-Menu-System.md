@@ -80,6 +80,11 @@ Install CockPit
 ```sh
 sudo apt install cockpit -y
 ```
+Enable ports 9090 TCP 
+```sh
+Open Firewall rules all allow for 9090 TCP
+Follow same steps you did for Valheim ports 2456,2457,2458
+```
 Start Cockpit Service
 ```sh
 sudo systemctl start cockpit
