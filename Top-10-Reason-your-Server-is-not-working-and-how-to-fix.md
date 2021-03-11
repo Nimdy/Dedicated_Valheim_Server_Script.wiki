@@ -2,7 +2,7 @@ After helping over 600 people setup there servers, here is the top 10 reasons th
 
 TL:DR
 
-* You do not have enough system resources to run the game and a server. Min requirements are 2CPU and 4GB RAM.  If you happen to get the game to run... it will only last a few moments.
+* **You do not have enough system resources to run the game and a server.** Min requirements are 2CPU and 4GB RAM.  If you happen to get the game to run... it will only last a few moments.
 
 * Your server password matches a name in your public display name. Your server password must be UNIQUE.
 
