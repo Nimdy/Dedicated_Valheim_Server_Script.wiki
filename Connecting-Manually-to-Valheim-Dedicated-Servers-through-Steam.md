@@ -12,6 +12,10 @@ How to manually connect to a Valheim server because it is not showing up in the 
 * Select viking toon to play
 * Press start
 
+
+![Screenshot of the Game Properties Tab](https://media.discordapp.net/attachments/775315445178695710/809837193233170502/unknown.png?width=724&height=517)
+
+
 If the games full menu comes up and does not go strait to character select screen, something is wrong
 
 
