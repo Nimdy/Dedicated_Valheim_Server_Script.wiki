@@ -10,15 +10,15 @@ TL:DR
 
 * You are installing from a Ubuntu ISO and not from a Cloud Service provider.  Additional steps are required. Google How to install steamcmd on Ubuntu 20.04 and How to install steam on Ubuntu 20.04 before launching the script.  We did not add this because most of the users are installing in a Cloud environment.
 
-* Your firewall rules are not setup correctly. Read the WIKI on how to complete this.  https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/AWS-Azure-GCP-and-DigitalOcean-Valheim-Port-Configuration
+* Your firewall rules are not setup correctly. [Read the WIKI on how to complete this.](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/AWS-Azure-GCP-and-DigitalOcean-Valheim-Port-Configuration)
+
+***
 
 
 
 
 
-
-
-1.  Password was less that 5 characters or password match public display name; must be unique and not special characters ( ! @ # $ %..etc)
+### 1.  Password was less that 5 characters or password match public display name; must be unique and not special characters ( ! @ # $ %..etc)
 ```sh
 Will not work:
 ./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password awesomeserver -public 1
@@ -37,7 +37,13 @@ If you made a mistake with this, edit the start_valheim.sh file, save it and res
 ```sh
 vi /home/steam/valheimserver/start_valheim.sh
 ```
-2.  Server stats where less than 2 CPU and less than 4 GB RAM ( 100% success for starting on 4CPU / 8GB RAM)
+***
+### 2.  Server has empty zones or random things falling from the sky
+
+Strange server occurances, things not saving, things becoming non-intractable, etc. are typically due to the server not being able to handle everything you're asking it to. This can be because of too large of a world, too many players at once, etc. 
+
+**Solve this by upgrading/resizing your server.**
+
 ```sh
 Will not work:
 1CPU 1GB RAM
@@ -47,7 +53,11 @@ Will not work:
 Will work:
 2CPU+ 4GB+
 ```
-3.  AWS Security tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
+
+[You can see a full list of server spec recommendations by clicking here](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Common-Questions-and-Helpful-Tips-for-Valheim-Dedicated-Servers#specs)
+
+***
+### 3.  AWS Security tab not setup correctly to allow SSH, 2456, 2457, 2458 TCP/UDP in and out
 ```sh
 ----Configure Networking
 * Once Ubuntu is up and ready, select it, and click the Security tab. 
@@ -62,12 +72,15 @@ Will work:
 * Port Range: 22 (default)
 ```
 
-4.  Google Cloud networking not setup correctly.  Not tagging the VM resources with 2456, 2457, 2458 TCP/UDP ingress and egress
-```sh
-I was bored so I did a non-listed tut for you. You're welcome!
-https://www.youtube.com/watch?v=aBlI5HzypkI&feature=youtu.be
-```
-5.  Azure not setting up networking correctly. Allowing 2456, 2457, 2458 TCP/UDP ports on firewall
+***
+### 4.  Google Cloud networking not setup correctly.  Not tagging the VM resources with 2456, 2457, 2458 TCP/UDP ingress and egress
+
+I was bored so I did a non-listed tut for you. [View Tutorial on YouTube](https://www.youtube.com/watch?v=aBlI5HzypkI&feature=youtu.be)
+
+You're welcome!
+
+***
+### 5.  Azure not setting up networking correctly. Allowing 2456, 2457, 2458 TCP/UDP ports on firewall
 ```sh
 * After creating your Azure VM, shutdown it down HARDCORE, just softly.
 * Go to "All resources"
@@ -84,9 +97,9 @@ https://www.youtube.com/watch?v=aBlI5HzypkI&feature=youtu.be
 * Add: Any/2456, Any/2457, Any/2458
 * Start your vm
 ```
-6.  DigitalOcean cannot connect to my server.
-DigitalOcean walkthrough:
-https://www.digitalocean.com/docs/networking/firewalls/how-to/configure-rules/#:~:text=To%20manage%20a%20firewall's%20rules,restricted%20again%20with%20other%20rules.
+***
+### 6.  DigitalOcean cannot connect to my server.
+[See DigitalOcean walkthrough here](https://www.digitalocean.com/docs/networking/firewalls/how-to/configure-rules/#:~:text=To%20manage%20a%20firewall's%20rules,restricted%20again%20with%20other%20rules.)
 
 If this doesnt work, just NUKE IT!
 
@@ -98,7 +111,8 @@ remove private IP address on eth0 (might be 10.10.something - do not remove your
 netplan apply
 reboot
 ```
-7.  Valheim Server not showing up in Steam Servers or Valheim Server: This is hit or miss. Do manual connections, it will work.
+***
+### 7.  Valheim Server not showing up in Steam Servers or Valheim Server: This is hit or miss. Do manual connections, it will work.
 ```sh
 * Open Steam
 * Right click Valheim game logo
@@ -110,17 +124,23 @@ reboot
 * Select viking toon to play
 * Press start
 ```
-8.  "Incompatible Version" error - Updating your server 
+***
+### 8.  "Incompatible Version" error - Updating your server 
 This error happens when the game client and server have mismatched versions.
 * Update the game client (via steam)
 * Update the server (restart the server) - Visit this link for details on [How To Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
 
 
-9.  ---add more when stuff happens---
-10. ---add more when stuff happens---
+***
+### 9.  ---add more when stuff happens---
 
 
+***
+### 10. ---add more when stuff happens---
+
+
+***
 So really it comes down to.... Misconfigurations of the network security policy of your hosting company.  I highly recommend getting SSH to work first. Meaning if you can SSH into your Ubuntu virtual machine, then your networking is configured successfully for SSH.  Which means, all you have to do is copy the rules for SSH and add ports: 2456,2457,2458 TCP/UDP. 
 
 Also make sure you set your passwords correctly. Do not have ' " @ ! within your passwords.... it will break the script. Make sure they are over 5 chars and not the same as your Public Display Name... the server will not start.
