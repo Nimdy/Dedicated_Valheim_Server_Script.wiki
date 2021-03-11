@@ -77,6 +77,7 @@ If you want to harden your Ubuntu Server even more, feel free to follow this awe
 
 
 Install CockPit
+https://cockpit-project.org/
 ```sh
 sudo apt install cockpit -y
 ```
