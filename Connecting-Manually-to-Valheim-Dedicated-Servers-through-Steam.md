@@ -1,5 +1,6 @@
 How to manually connect to a Valheim server because it is not showing up in the Server Listing on Steam:
 
+1. Verify the IP address of your Valheim Server.  The Njord Menu shows this information. Do not try to connect to a NAT IP address.
 
 * Open Steam
 * Right click Valheim game logo
