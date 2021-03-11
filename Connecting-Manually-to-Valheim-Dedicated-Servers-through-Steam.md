@@ -9,6 +9,9 @@ How to manually connect to a Valheim server because it is not showing up in the 
 > * 172.16.0.0 to 172.31.255.255
 > * 192.168.0 0 to 192.168.255.255
 
+
+3. Follow these steps within the Steam Program and manually set your IP Address and port.
+
 * Open Steam
 * Right click Valheim game logo
 * Select properties
