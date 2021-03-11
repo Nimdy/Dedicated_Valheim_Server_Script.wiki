@@ -2,6 +2,13 @@ How to manually connect to a Valheim server because it is not showing up in the 
 
 1. Verify the IP address of your Valheim Server.  The Njord Menu shows this information. Do not try to connect to a NAT IP address.
 
+2. If the IP Address of your Dedicated Cloud Server is within these ranges, you will not be able to connect. 
+
+> Private IP ranges:
+> * 10.0.0.0 to 10.255.255.255 
+> * 172.16.0.0 to 172.31.255.255
+> * 192.168.0 0 to 192.168.255.255
+
 * Open Steam
 * Right click Valheim game logo
 * Select properties
