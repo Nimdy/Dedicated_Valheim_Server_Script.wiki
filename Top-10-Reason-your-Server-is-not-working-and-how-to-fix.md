@@ -4,7 +4,7 @@ TL:DR
 
 * You do not have enough system resources to run the game and a server. Min requirements are 2CPU and 4GB RAM.  If you happen to get the game to run... it will only last a few moments.
 
-* Your server password matches a name in your public display name. Your server password must be unique.
+* Your server password matches a name in your public display name. Your server password must be UNIQUE.
 
 * You did not install the game with root or a proper sudoer
 
