@@ -1,4 +1,5 @@
 #### Table of contents
+* [What specs should my server have?](#specs) 
 * [How do I update my Valheim Server](#update) 
 * [How do players connect to the server](#connect) 
 * [How often does the server save?](#save-freq) 
@@ -6,10 +7,28 @@
 * [How do I change my server password](#password) 
 * [How do I add an admin to my server](#admin) 
 * [How do I edit a file](#file-edit) 
-* [How do I connect via ssh](#ssh) 
+* [How do I connect via ssh](#ssh)
+
 
 ## Server Specific Questions
 
+<a name="requirements"></a>
+### What specs should my server have?
+Below are the spec recommendations:
+```sh
+Test results from lab environment
+* Software: Linux Server distro.
+* Minimal Hardware: 1CPU 1GB RAM 4GB Storage (STUFF WILL BREAK but it will start... for how long... results will vary )
+* Recommended Hardware: 4CPU+ 16GB RAM 256GB Storage
+--------------------------------------------
+1-3  players 1 CPU 1GB RAM 4GB Storage    (using cloud services will be hit or miss to keep server running)
+2-5  players 2 CPU 4GB    RAM 64GB  Storage 
+5-7  players 3 CPU 6GB    RAM 100GB Storage
+8-10 players 4 CPU 8-16GB RAM 256GB Storage (16GB RAM+ for larger servers)
+Network Connection 5 players 10MBps (up/down) Latency 1-20ms
+```
+
+***
 <a name="update"></a>
 ### How do I update my Valheim Server?
 The server updates whenever it's started. So you just need to stop & start the server/service.
@@ -86,18 +105,4 @@ There's numerous ways to edit the files on the server. All of our examples and i
 ### How do I connect via ssh?
 This is beyond the scope of this project, but you can check out [this guide from DigitalOcean.](https://www.digitalocean.com/docs/droplets/how-to/connect-with-ssh/)
 
-  
-*Nerd Stats:
-```sh
-Test results from lab environment
-* Software: Linux Server distro.
-* Minimal Hardware: 1CPU 1GB RAM 4GB Storage (STUFF WILL BREAK but it will start... for how long... results will vary )
-* Recommended Hardware: 4CPU+ 16GB RAM 256GB Storage
---------------------------------------------
-1-3  players 1 CPU 1GB RAM 4GB Storage    (using cloud services will be hit or miss to keep server running)
-2-5  players 2 CPU 4GB    RAM 64GB  Storage 
-5-7  players 3 CPU 6GB    RAM 100GB Storage
-8-10 players 4 CPU 8-16GB RAM 256GB Storage (16GB RAM+ for larger servers)
-Network Connection 5 players 10MBps (up/down) Latency 1-20ms
-```
   
