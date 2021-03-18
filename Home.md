@@ -12,7 +12,7 @@ https://valheimbugs.featureupvote.com/
 
 [[Helpful Tips and Common issues|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Common-Questions-and-Helpful-Tips-for-Valheim-Dedicated-Servers]]
 
-[[DigitalOcean, AWS, Azure and GCP Port Configurations|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/AWS-Azure-GCP-and-DigitalOcean-Valheim-Port-Configuration]]
+[[How to Valheim Server Port Configuration: DigitalOcean, AWS, Azure and GCP|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Valheim-Server-Port-Configuration:-DigitalOcean,-AWS,-Azure-and-GCP]]
 
 
 [[Migrate World Data from Server to Server |https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Migrate-Valheim-Map-Data-from-server-to-server]]
