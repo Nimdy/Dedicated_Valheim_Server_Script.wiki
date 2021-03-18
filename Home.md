@@ -10,10 +10,9 @@ https://valheimbugs.featureupvote.com/
 
 [How To Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
-[[Helpful Tips and Common issues|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Common-Questions-and-Helpful-Tips-for-Valheim-Dedicated-Servers]]
-
 [[How to Valheim Server Port Configuration: DigitalOcean, AWS, Azure and GCP|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Valheim-Server-Port-Configuration:-DigitalOcean,-AWS,-Azure-and-GCP]]
 
+[[Helpful Tips and Common issues|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Common-Questions-and-Helpful-Tips-for-Valheim-Dedicated-Servers]]
 
 [[Migrate World Data from Server to Server |https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Migrate-Valheim-Map-Data-from-server-to-server]]
 
