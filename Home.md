@@ -14,6 +14,6 @@ https://valheimbugs.featureupvote.com/
 
 [[How to Migrate Valheim Map Data from Server to Server |https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Migrate-Valheim-Map-Data-from-server-to-server]]
 
-[[Helpful Tips and Common issues|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Common-Questions-and-Helpful-Tips-for-Valheim-Dedicated-Servers]]
+[[How to Backup Valheim Data Automatically|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-set-automatic-backups-for-Valheim-Server-World-Data-in-Ubuntu]]
 
-[[Backing up Data manually|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-backup-Valheim-Server-World-Data-in-Ubuntu]]
+[[Helpful Tips and Common issues|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/Common-Questions-and-Helpful-Tips-for-Valheim-Dedicated-Servers]]
