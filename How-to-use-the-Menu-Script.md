@@ -1,8 +1,8 @@
 The new menu system provides all types of awesome features and was designed to help all levels of Linux experienced users.
 
-Current Version: 2.0.2-Lofn
+Current Version: 2.2-Lofn
 
-[![Thumbnail](https://img.youtube.com/vi/eW6Zi76Qymw/0.jpg)](https://www.youtube.com/watch?v=eW6Zi76Qymw)
+[![Thumbnail](https://img.youtube.com/vi/668c4d7TQ3Y/0.jpg)](https://www.youtube.com/watch?v=668c4d7TQ3Y)
 ***
 
 
