@@ -8,7 +8,7 @@ https://valheimbugs.featureupvote.com/
 
 [[How to Secure your Valheim Server|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-secure-your-Dedicated-Valheim-Server-(Ubuntu)-and-maximize-your-Administrative-experience-with-the-Advance-Menu-System]]
 
-[How To Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
+[How to Update Your Valheim Server](https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Update-Your-Valheim-Server)
 
 [[How to Valheim Server Port Configuration: DigitalOcean, AWS, Azure and GCP|https://github.com/Nimdy/Dedicated_Valheim_Server_Script/wiki/How-to-Valheim-Server-Port-Configuration:-DigitalOcean,-AWS,-Azure-and-GCP]]
 
