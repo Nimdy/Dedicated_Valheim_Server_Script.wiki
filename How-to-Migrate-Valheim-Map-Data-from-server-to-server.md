@@ -93,6 +93,10 @@ cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.db /home/st
 cp /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwl /home/steam/.config/unity3d/IronGate/Valheim/worlds/WorldNameFile.fwlOLDBAD
 ```
 
+Your WorldNameFile.db and WorldNameFile.fwl, should have permissions like the example below... 
+
+![savedworld](https://user-images.githubusercontent.com/16698453/112330818-ac72ae00-8cb8-11eb-8267-af875674e2eb.PNG)
+
 **11. Make sure edit start_valheim.sh configuration file.  -world "WorldNameFile" and world data files (WorldNameFile.db WorldNameFile.fwl) are the same.**
 ```sh
 vi /home/steam/valheimserver/start_valheim.sh
