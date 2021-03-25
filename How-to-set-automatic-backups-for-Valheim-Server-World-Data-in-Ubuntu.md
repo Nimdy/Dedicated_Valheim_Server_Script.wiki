@@ -29,8 +29,9 @@ systemctl stop valheimserver.service
 
 #Wait for RAM to offload to .db and .db.old
 #allows for the closing of the databases.
-sleep 10
+sleep 20
 
+systemctl start valheimserver.service
 ## Tar Section. Create a backup file, with the current date in its name.
 ## Add -h to convert the symbolic links into a regular files.
 ## Backup some system files, also the entire `/home` directory, etc.
