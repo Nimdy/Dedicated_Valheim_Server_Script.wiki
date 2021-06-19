@@ -30,6 +30,12 @@ cd /home/steam/.config/unity3d/IronGate/Valheim/worlds/
 or
 cd ~/.config/unity3d/IronGate/Valheim/worlds/
 ```
+New Njord Menu Folder Structure
+```sh
+cd /home/steam/.config/unity3d/IronGate/Valheim/(Your World Name)/worlds/
+or
+cd ~/.config/unity3d/IronGate/Valheim/(Your World Name)/worlds/
+```
 -Display files within the worlds directory via SSH
 ```sh
 ls -lisa /home/steam/.config/unity3d/IronGate/Valheim/worlds/
