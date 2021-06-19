@@ -1,6 +1,6 @@
 The new menu system provides all types of awesome features and was designed to help all levels of Linux experienced users.
 
-Current Version: 2.2-Lofn
+Current Version: 3.0 Lofns Love
 
 [![Thumbnail](https://img.youtube.com/vi/668c4d7TQ3Y/0.jpg)](https://www.youtube.com/watch?v=668c4d7TQ3Y)
 ***
@@ -13,12 +13,12 @@ cd /opt/Dedicated_Valheim_Server_Script
 
 Make sure to change permissions on the menu system, so it can execute.
 ```sh 
-chmod +x menu.sh
+chmod +x njordmenu.sh
 ```
 
 To launch the menu system: (As root or sudo -i)
 ```sh
-./menu.sh
+./njordmenu.sh
 ```
 
 # The Menu system provides a quick and easy way for you to manage your Valheim Dedicated Server
