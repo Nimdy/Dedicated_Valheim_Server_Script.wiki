@@ -21,15 +21,18 @@ TL:DR
 ### 1.  Password was less that 5 characters or password match public display name; must be unique and not special characters ( ! @ # $ %..etc)
 ```sh
 Will not work:
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password awesomeserver -public 1
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1234 -public 1
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 123 -public 1
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 12 -public 1
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1 -public 1
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1 -public 1
-./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password (NO FREAKING PASSWORD!!!!) -public 1
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password awesomeserver -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1234 -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 123 -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 12 -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1 -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password 1 -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AwesomeServer -password (NO FREAKING PASSWORD!!!!) -public 1 -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
 
 Will work
+./valheim_server.x86_64 -name "Zero's Testing Server One" -port "2456" -nographics -batchmode -world "WorldNameOne" -password "HappyScripts" -public "1" -savedir "/home/steam/.config/unity3d/IronGate/Valheim/WorldNameOne"
+
+
 ./valheim_server.x86_64 -name "My Awesome Server" -port 2456 -nographics -batchmode -world AweWorldServer -password SuperDuperPass -public 1
 ```
 
@@ -40,7 +43,7 @@ vi /home/steam/valheimserver/start_valheim.sh
 ***
 ### 2.  Server has empty zones or random things falling from the sky
 
-Strange server occurances, things not saving, things becoming non-intractable, etc. are typically due to the server not being able to handle everything you're asking it to. This can be because of too large of a world, too many players at once, etc. 
+Strange server occurrences, things not saving, things becoming non-intractable, etc. are typically due to the server not being able to handle everything you're asking it to. This can be because of too large of a world, too many players at once, etc. 
 
 **Solve this by upgrading/resizing your server.**
 
@@ -103,7 +106,7 @@ You're welcome!
 
 If this doesnt work, just NUKE IT!
 
-__*DigitalOcean private IP and routing fix for Valheim: *__
+__*DigitalOcean private IP and routing fix for Valheim: Not really needed anymore but if you run into some crazy networking issues... just blow it away*__
 ```sh
 edit 50-cloud-init.yaml
 vi /etc/netplan/50-cloud-init.yaml
