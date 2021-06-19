@@ -2,7 +2,7 @@ The new menu system provides all types of awesome features and was designed to h
 
 Current Version: 3.0 Lofns Love
 
-[![Thumbnail](https://img.youtube.com/vi/668c4d7TQ3Y/0.jpg)](https://www.youtube.com/watch?v=668c4d7TQ3Y)
+[![Thumbnail](https://img.youtube.com/vi/E1oGIP0w06Q/0.jpg)](https://www.youtube.com/watch?v=E1oGIP0w06Q)
 ***
 
 
