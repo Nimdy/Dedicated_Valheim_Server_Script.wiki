@@ -35,7 +35,7 @@ systemctl start valheimserver_*yourWorldName*.service
 ## Add -h to convert the symbolic links into a regular files.
 ## Backup some system files, also the entire `/home` directory, etc.
 ## --exclude some directories, for example the the browser's cache, `.bash_history`, etc.
-tar zcvf "/home/steam/backups/valheim-backup-$TODAY.tgz" /home/steam/.config/unity3d/IronGate/Valheim/* 
+tar zcvf "/home/steam/backups/valheim-backup-$TODAY.tgz" /home/steam/.config/unity3d/IronGate/Valheim/(Your World Name)/* 
 chown steam:steam /home/steam/backups/valheim-backup-$TODAY.tgz
 ```
 
